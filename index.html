@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Website Showreel</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Bricolage+Grotesque:wght@400;800&family=Bagel+Fat+One&family=Noto+Serif+Kannada:wght@600;800&display=swap">
+<style>
+:root{--ink:#0b0b0e;--paper:#f4f1ec}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:#000;overflow:hidden}
+#wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+#stage{width:1280px;height:720px;position:relative;overflow:hidden;transform-origin:center;flex:none;background:var(--ink);font-family:"Bricolage Grotesque",system-ui,sans-serif;color:#fff}
+.s{position:absolute;inset:0;clip-path:circle(0 at 50% 55%);transition:clip-path 1s cubic-bezier(.7,0,.2,1);overflow:hidden}
+.s.on{clip-path:circle(150% at 50% 55%)}
+.s *{opacity:0}
+.s.on .a{animation:up .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:var(--d,.6s)}
+@keyframes up{from{opacity:0;transform:translateY(60px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes inL{from{opacity:0;transform:translateX(-300px)}to{opacity:1;transform:none}}
+@keyframes inR{from{opacity:0;transform:translateX(300px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(0)}70%{transform:scale(1.12)}100%{opacity:1;transform:scale(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes slide{from{left:0}to{left:100%}}
+@keyframes rise{from{opacity:1;transform:translateY(420px)}to{opacity:1;transform:none}}
+@keyframes pulse{50%{transform:scale(1.06)}}
+.hide{opacity:0}
+/* intro */
+#s0{background:#0b0b0e}
+#s0 .q{position:absolute;left:0;right:0;top:290px;text-align:center;font:400 90px/1 "Instrument Serif",serif;color:#f4f1ec}
+#s0.on .q{animation:type 2.4s steps(29,end) .6s forwards}
+@keyframes type{from{opacity:1;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+#s0 .cur{position:absolute;left:0;right:0;top:420px;text-align:center;font:400 28px "Bricolage Grotesque";color:#c99a56}
+#sb{background:#101216}
+#sb .b{position:absolute;max-width:700px;padding:26px 36px;font:400 40px/1.25 "Bricolage Grotesque";border-radius:36px;transform-origin:bottom}
+#sb .l{left:110px;background:#262a31;border-bottom-left-radius:8px}
+#sb .r{right:110px;background:#1f8f55;border-bottom-right-radius:8px}
+#sb .sf{position:absolute;left:0;right:0;top:600px;text-align:center;font:italic 400 54px "Instrument Serif",serif;color:#F2B01E}
+#sc{background:linear-gradient(135deg,#10262b,#1F4D2B)}
+#sc .ty{position:absolute;left:560px;top:250px;width:160px;height:80px;border-radius:40px;background:#262a31;display:flex;align-items:center;justify-content:center;gap:12px}
+#sc.on .ty{animation:dots 1.9s .4s forwards}
+@keyframes dots{0%{opacity:0;transform:scale(.5)}12%,80%{opacity:1;transform:none}100%{opacity:0;transform:scale(.8)}}
+#sc .ty i{width:18px;height:18px;border-radius:50%;background:#aab}
+#sc.on .ty i{animation:bnc .6s ease infinite}
+@keyframes bnc{0%,100%{opacity:1;transform:translateY(0)}50%{opacity:1;transform:translateY(-14px)}}
+#sc .w{position:absolute;left:0;right:0;top:170px;text-align:center;font:400 150px/1 "Instrument Serif",serif;color:#f8f1e7}
+#sc .w2{position:absolute;left:0;right:0;top:340px;text-align:center;font:italic 400 130px/1 "Instrument Serif",serif;color:#F2B01E}
+#sc .w3{position:absolute;left:0;right:0;top:540px;text-align:center;font:800 44px "Bricolage Grotesque";color:#f8f1e7}
+.by{position:absolute;left:74px;top:660px;padding:8px 20px;border-radius:30px;background:rgba(255,255,255,.16);font:600 20px "Bricolage Grotesque"}
+/* interiors */
+#s1{background:#10262b;color:#f8f1e7}
+#s1 h2{position:absolute;left:80px;top:150px;font:400 88px/1 "Instrument Serif",serif;width:560px}
+#s1 h2 em{color:#c99a56}
+#s1 .tag{position:absolute;left:80px;top:70px;font:600 22px "Bricolage Grotesque";color:#e8c2b8}
+#s1 .rate{position:absolute;left:80px;top:520px;font:400 34px "Instrument Serif",serif;color:#c99a56}
+#s1 .room{position:absolute;right:70px;top:130px;width:520px;height:420px;border:2px solid #c99a56;background:#13292e;overflow:hidden;border-radius:8px}
+#s1 .room svg{position:absolute;inset:0;width:100%;height:100%}
+#s1 .pl path,#s1 .pl rect,#s1 .pl circle{fill:none;stroke:#f8f1e7;stroke-width:2;stroke-dasharray:900;stroke-dashoffset:900}
+#s1.on .pl *{opacity:1;animation:draw 2.2s ease forwards;animation-delay:1s}
+#s1 .r3{clip-path:inset(0 100% 0 0)}
+#s1 .r3 *{opacity:1}
+#s1.on .r3{animation:wipe 2.2s cubic-bezier(.6,0,.3,1) 3.2s forwards}
+#s1 .h{position:absolute;top:0;bottom:0;width:4px;background:#c99a56;left:0}
+#s1.on .h{opacity:1;animation:slide 2.2s cubic-bezier(.6,0,.3,1) 3.2s forwards}
+#s1 .lbl{position:absolute;bottom:12px;font:600 18px "Bricolage Grotesque";color:#f8f1e7}
+/* taaza */
+#s2{background:#1F4D2B;color:#F5F7EF}
+#s2 .kn{position:absolute;left:70px;top:60px;font:800 130px/1 "Noto Serif Kannada",serif;color:#F2B01E}
+#s2 h2{position:absolute;left:74px;top:240px;font:800 62px/1.05 "Bricolage Grotesque";width:560px}
+#s2 .sub{position:absolute;left:74px;top:470px;font:400 26px "Bricolage Grotesque";color:#cfe0c4;width:480px}
+#s2 .dose{position:absolute;right:130px;top:90px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#F2B01E,#d98f10 70%);box-shadow:0 0 0 14px #0F2E1A,0 0 0 16px #F2B01E}
+#s2.on .dose{animation:pop 1s .5s forwards,spin 20s linear 1.5s infinite}
+#s2 .dose::after{content:"";position:absolute;inset:60px;border-radius:50%;border:3px dashed #8a5a05;opacity:.5}
+#s2 .row{position:absolute;right:60px;width:480px;display:flex;justify-content:space-between;background:#0F2E1A;border-left:8px solid #F2B01E;padding:12px 22px;font:800 28px "Bricolage Grotesque"}
+#s2 .row span:last-child{color:#F2B01E}
+/* chandranna */
+#s3{background:linear-gradient(#FF9F1C,#FF5D73 55%,#140F2E)}
+#s3 .sun{position:absolute;left:50%;top:70px;width:300px;height:300px;margin-left:-150px;border-radius:50%;background:#F4E04D;box-shadow:0 0 120px 40px #ffe98a}
+#s3.on .sun{animation:rise 1.8s cubic-bezier(.2,.8,.2,1) .5s forwards}
+#s3 .rays{position:absolute;left:50%;top:-110px;width:700px;height:700px;margin-left:-350px;background:repeating-conic-gradient(rgba(255,255,255,.18) 0 6deg,transparent 6deg 20deg)}
+#s3.on .rays{opacity:1;animation:spin 30s linear infinite}
+#s3 .kn{position:absolute;left:0;right:0;top:300px;text-align:center;font:800 150px/1 "Noto Serif Kannada",serif;color:#fff;text-shadow:0 8px 0 #140F2E}
+#s3 .dp{position:absolute;left:0;right:0;top:480px;text-align:center;font:400 62px "Bagel Fat One";color:#F4E04D}
+#s3 .chips{position:absolute;left:0;right:0;top:590px;display:flex;justify-content:center;gap:18px;font:800 24px "Bricolage Grotesque"}
+#s3 .chips b{background:#F4E04D;color:#140F2E;padding:10px 22px;border-radius:30px}
+#s3 .gm{position:absolute;left:60px;top:50px;font:400 40px "Bagel Fat One";color:#140F2E}
+#s3 .rv{position:absolute;right:60px;top:50px;font:400 40px "Bagel Fat One";color:#140F2E}
+/* outro */
+#s4{background:radial-gradient(circle at 50% 40%,#1b1640,#0b0b0e 70%)}
+#s4 .bar{position:absolute;left:0;right:0;top:120px;height:10px;display:flex}
+#s4 .bar i{flex:1;transform:scaleX(0);transform-origin:left}
+#s4.on .bar i{opacity:1;animation:pop .8s forwards}
+#s4 .c1{position:absolute;left:0;right:0;top:230px;text-align:center;font:400 150px/1 "Instrument Serif",serif;color:#f4f1ec}
+#s4 .c2{position:absolute;left:0;right:0;top:400px;text-align:center;font:800 56px "Bricolage Grotesque";color:#F2B01E}
+#s4.on .c2{animation:up .9s 1.4s forwards,pulse 2s 2.5s infinite}
+#s4 .c3{position:absolute;left:0;right:0;top:520px;text-align:center;font:400 30px "Bricolage Grotesque";color:#aaa}
+#bar{position:absolute;left:0;bottom:0;height:5px;background:#F2B01E;width:0;z-index:5}
+#btn{position:fixed;right:16px;bottom:16px;z-index:9;font:600 14px sans-serif;padding:10px 16px;border:0;border-radius:20px;background:#F2B01E;cursor:pointer}
+</style></head><body>
+<div id="wrap"><div id="stage">
+
+<section class="s" id="s0">
+ <div class="q">Do you want your own website?</div>
+ <div class="cur a" style="--d:3.4s">Wait. Don’t scroll yet.</div>
+</section>
+
+<section class="s" id="sb">
+ <div class="b r a" style="top:70px;--d:.5s">I really want a website for my business…</div>
+ <div class="b l a" style="top:210px;--d:1.5s">So hire a team?</div>
+ <div class="b r a" style="top:340px;--d:2.6s">But I don’t have the time. Or a team. Or any idea where to start.</div>
+ <div class="sf a" style="--d:4.2s">Sound familiar?</div>
+</section>
+
+<section class="s" id="sc">
+ <div class="ty"><i></i><i style="animation-delay:.15s"></i><i style="animation-delay:.3s"></i></div>
+ <div class="w a" style="--d:2.3s">Don’t worry.</div>
+ <div class="w2 a" style="--d:2.9s">I’m here.</div>
+ <div class="w3 a" style="--d:4s">Here are a few sample works done by me.</div>
+</section>
+
+<section class="s" id="s1">
+ <div class="tag a" style="--d:.4s">Interior design studio</div>
+ <div class="by a" style="--d:1.2s">Work 1 of 3 · Designed and built by me</div>
+ <h2 class="a" style="--d:.6s">R R Interiors:<br>homes shaped in <em>wood, light</em> and detail.</h2>
+ <div class="rate a" style="--d:1.6s">★★★★★ 4.9 from 396 Google reviews</div>
+ <div class="room a" style="--d:.4s">
+  <svg viewBox="0 0 520 420" class="pl"><rect x="30" y="30" width="460" height="360"/><rect x="70" y="80" width="190" height="80"/><circle cx="360" cy="260" r="70"/><path d="M30 200 Q70 150 110 200"/><rect x="330" y="60" width="120" height="50"/></svg>
+  <svg viewBox="0 0 520 420" class="r3"><rect x="30" y="30" width="460" height="360" fill="#e8c2b8"/><rect x="30" y="300" width="460" height="90" fill="#8a5a2b"/><rect x="70" y="80" width="190" height="80" rx="14" fill="#10262b"/><circle cx="360" cy="260" r="70" fill="#c99a56"/><path d="M30 200 Q70 150 110 200 V390 H30Z" fill="#14292e"/><rect x="330" y="60" width="120" height="50" fill="#f8f1e7"/></svg>
+  <div class="h"></div>
+  <span class="lbl" style="left:16px">2D plan</span><span class="lbl" style="right:16px">3D render</span>
+ </div>
+</section>
+
+<section class="s" id="s2">
+ <div class="kn a" style="--d:.4s">ತಾಜಾ ತಿಂಡಿ</div>
+ <h2 class="a" style="--d:.8s">Taaza Thindi: fresh tiffin, served the Bengaluru way.</h2>
+ <div class="sub a" style="--d:1.4s">Banashankari · 4.5 on Google<br>Open 7 AM to 9:30 PM</div>
+ <div class="dose"></div>
+ <div class="by a" style="--d:1.2s">Work 2 of 3 · Designed and built by me</div>
+ <div class="row" style="top:470px;animation:inR .8s 1.2s forwards"><span>Idli · ಇಡ್ಲಿ</span><span>₹15</span></div>
+ <div class="row" style="top:535px;animation:inR .8s 1.5s forwards"><span>Kesaribhath</span><span>₹18</span></div>
+ <div class="row" style="top:600px;animation:inR .8s 1.8s forwards"><span>Masala dose</span><span>₹38</span></div>
+</section>
+
+<section class="s" id="s3">
+ <div class="rays"></div><div class="sun"></div>
+ <div class="by a" style="--d:1.2s;left:50%;margin-left:-190px">Work 3 of 3 · Designed and built by me</div>
+ <div class="gm a" style="--d:1s">Good morning.</div>
+ <div class="rv a" style="--d:2.4s">4.3 ★ 827 reviews</div>
+ <div class="kn a" style="--d:1.2s">ಚಂದ್ರಣ್ಣ</div>
+ <div class="dp a" style="--d:1.8s">Thindi Mane</div>
+ <div class="chips"><b style="animation:pop .6s 2.3s forwards">Onion dose</b><b style="animation:pop .6s 2.5s forwards">Tatte idli</b><b style="animation:pop .6s 2.7s forwards">Filter coffee</b></div>
+</section>
+
+<section class="s" id="s4">
+ <div class="bar"><i style="background:#c99a56;animation-delay:.5s"></i><i style="background:#F2B01E;animation-delay:.7s"></i><i style="background:#FF5D73;animation-delay:.9s"></i></div>
+ <div class="c1 a" style="--d:.6s">Your brand next?</div>
+ <div class="c2">DM for more info and for your website</div>
+ <div class="c3 a" style="--d:2s">Websites made to feel like the place they belong to.</div>
+</section>
+<div id="bar"></div>
+</div></div>
+<script>
+var st=document.getElementById('stage'),S=[].slice.call(document.querySelectorAll('.s')),
+D=[5.2,6.8,6.5,8,8,8,7.5],T=[],bar=document.getElementById('bar');
+function fit(){var k=Math.min(innerWidth/1280,innerHeight/720);st.style.transform='scale('+k+')'}
+addEventListener('resize',fit);fit();
+function play(){
+ T.forEach(clearTimeout);T=[];
+ S.forEach(function(s){s.classList.remove('on');s.style.zIndex=0});
+ var tot=D.reduce(function(a,b){return a+b},0),t=0;
+ bar.style.transition='none';bar.style.width='0';void bar.offsetWidth;
+ bar.style.transition='width '+tot+'s linear';bar.style.width='100%';
+ D.forEach(function(d,i){
+  T.push(setTimeout(function(){S[i].style.zIndex=i+1;S[i].classList.add('on')},t*1000+(i?0:100)));
+  t+=d;
+ });
+}
+document.getElementById('wrap').onclick=play;
+document.fonts.ready.then(play);
+</script>
+</body></html>
